@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install pypdf)",
+      "Bash(python -c \":*)",
+      "Bash(python convert_pdf.py \"eu_doc_files/OJ_C_202406691_EN_TXT.pdf\")",
+      "Bash(python convert_pdf.py \"eu_doc_files/CELEX_32021R2139_EN_TXT.pdf\")"
+    ]
+  }
+}
